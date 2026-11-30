@@ -28,9 +28,11 @@ The tag references are at Int32 indices 381671, 381672, 380940, 380941, 380938,
 and 380939. `A6g` enumerates tagged objects, `u6g` obtains their Transform and
 `qkh` obtains position. Each group contains size² stickers.
 
-`TestWinOne` tracks three axes separately. It rounds float32(position * 8) with
-Unity RoundToInt, starts the previous coordinate at -1, and considers a group
-solved if at least one axis remains constant. The negative sentinel behavior
+`TestWinOne` tracks three axes separately. It floors float32(position * 8) with
+Unity FloorToInt, starts the previous coordinate at -1, and considers a group
+solved if at least one axis remains constant. Native helper `w9g` delegates to `E=global.Math.floor`; boundary residuals
+(such as 0.99999994 versus 1.0) must not be rounded to the nearest integer.
+The negative sentinel behavior
 is preserved exactly in `tests/grade.py`; this is not a generic cube solver.
 The verifier independently recomputes the criterion and cross-checks the native
 result for stable snapshots. Empty groups are rejected, although the native

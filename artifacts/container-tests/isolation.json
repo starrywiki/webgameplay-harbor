@@ -1,0 +1,8 @@
+{
+  "agent_private_socket_denied": true,
+  "agent_state_write_denied": true,
+  "agent_reward_write_denied": true,
+  "game_public_egress_denied": true,
+  "same_browser_after_reconnect": true,
+  "cumulative_gui_calls": 3
+}

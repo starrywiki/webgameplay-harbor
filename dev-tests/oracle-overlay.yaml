@@ -1,0 +1,4 @@
+services:
+  game:
+    environment:
+      ORACLE_MODE: "1"

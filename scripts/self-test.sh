@@ -29,6 +29,23 @@ for target in [('1.1.1.1',443),('8.8.8.8',53)]:
  raise SystemExit('public egress is reachable')
 print('game public egress denied at container network layer')
 PY
-.venv-runtime/bin/python dev-tests/mcp_smoke.py http://127.0.0.1:18000/mcp > artifacts/container-tests/mcp-smoke.json
+compose cp "$PROJECT_ROOT/dev-tests/mcp_smoke.py" game:/tmp/mcp_smoke.py
+compose exec -T game python /tmp/mcp_smoke.py http://127.0.0.1:8000/mcp > artifacts/container-tests/mcp-smoke.json
 compose exec -T --user root main /tests/test.sh
 compose cp main:/logs/verifier/. artifacts/container-tests/
+
+python3 - <<'PYTEST'
+import json
+from pathlib import Path
+p=Path('artifacts/container-tests/evidence.json');e=json.loads(p.read_text())
+assert e['calls']==3
+assert sum(r['reason']=='initial' for r in e['snapshots'])==1
+Path('artifacts/container-tests/isolation.json').write_text(json.dumps({
+ 'agent_private_socket_denied': True,
+ 'agent_state_write_denied': True,
+ 'agent_reward_write_denied': True,
+ 'game_public_egress_denied': True,
+ 'same_browser_after_reconnect': True,
+ 'cumulative_gui_calls': e['calls']
+},indent=2)+'\n')
+PYTEST

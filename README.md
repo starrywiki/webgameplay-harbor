@@ -27,6 +27,7 @@ Agent 使用普通用户，无 sudo，无 Docker socket，禁止获取新权限�
 ./scripts/bootstrap.sh
 ./scripts/build.sh
 ./scripts/self-test.sh
+./scripts/oracle-test.sh
 ./scripts/run-model.sh
 ```
 
@@ -35,7 +36,7 @@ Agent 使用普通用户，无 sudo，无 Docker socket，禁止获取新权限�
 ```bash
 CODEX_FORCE_AUTH_JSON=1 .venv/bin/harbor run \
   -p tasks/y8-rubiks-cube-3d -a codex -m openai/gpt-6.1-sol \
-  --ak version=0.164.0 --effort medium \
+  --ak version=0.164.0 --ak web_search=disabled --effort medium \
   --jobs-dir jobs --job-name model-trial
 ```
 
@@ -81,7 +82,7 @@ CODEX_FORCE_AUTH_JSON=1 .venv/bin/harbor run \
 
 正常未完成输出 `0.0` 并正常退出。浏览器崩溃、证据损坏、原生/复刻结果不一致、私有 socket 不可用等情况，移除旧 reward、非零退出并写 error.txt，绝不以 0 分掩盖故障。Agent 超时仅停止 Agent，游戏服务继续存活，Verifier 冻结动作、等待当前转层结束后结算。
 
-零进展基线与正向 Oracle 的结果、视频和原生证据分别存于 `artifacts/self-tests/`。Oracle 通过原生转层函数逐步逆转真实打乱序列，不直接改胜利标志；Oracle 模式显式标记，生产判分器拒绝将其当作模型证据。
+主机开发自检存于 `artifacts/self-tests/`；与正式 Trial 同镜像的容器零分、MCP 与隔离验收存于 `artifacts/container-tests/`，容器正向 Oracle 存于 `artifacts/container-oracle/`，完整 Harbor 零操作 Trial 存于 `artifacts/harbor-zero/`。Oracle 通过原生转层函数逐步逆转真实打乱序列，不直接改胜利标志；Oracle 模式显式标记，生产判分器拒绝将其当作模型证据。
 
 ## 模型试玩结果
 

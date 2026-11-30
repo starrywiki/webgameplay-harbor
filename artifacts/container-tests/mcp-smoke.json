@@ -1,0 +1,1 @@
+{"transport": "streamable-http", "tools": ["click", "drag", "key_down", "key_press", "key_up", "move", "screenshot", "scroll", "wait"], "image": true, "invalid_input_rejected": true, "browser_shortcut_rejected": true, "reconnect": true}
