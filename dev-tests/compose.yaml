@@ -1,0 +1,9 @@
+services:
+  main:
+    image: harbor-webgame-agent:local
+    volumes:
+      - ${PROJECT_ROOT}/tasks/y8-rubiks-cube-3d/tests:/tests:ro
+  game:
+    image: harbor-webgame-runtime:local
+    ports:
+      - 127.0.0.1:18000:8000

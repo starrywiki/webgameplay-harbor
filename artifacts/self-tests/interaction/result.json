@@ -1,0 +1,11 @@
+{
+  "reward": 0.0,
+  "reason": "no valid completed 3x3 solve",
+  "manual_turns": 1,
+  "eligible_epochs": [
+    1
+  ],
+  "final_epoch": 1,
+  "native_solved": false,
+  "oracle_used": false
+}

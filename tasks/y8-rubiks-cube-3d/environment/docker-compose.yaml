@@ -1,0 +1,30 @@
+services:
+  main:
+    networks: [gui, internet]
+    cap_drop: [NET_RAW, NET_ADMIN, SYS_ADMIN, SYS_PTRACE]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - trusted:/trusted:ro
+    depends_on:
+      game:
+        condition: service_healthy
+  game:
+    build:
+      context: .
+      dockerfile: Runtime.Dockerfile
+    networks: [gui]
+    shm_size: 512mb
+    volumes:
+      - trusted:/trusted
+    healthcheck:
+      test: [CMD, python, -c, "import os; assert os.path.exists('/trusted/admin.sock')"]
+      interval: 3s
+      timeout: 2s
+      retries: 40
+      start_period: 90s
+networks:
+  gui:
+    internal: true
+  internet: {}
+volumes:
+  trusted: {}

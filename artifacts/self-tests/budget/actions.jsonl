@@ -1,0 +1,2 @@
+{"time": 1796028467.097868, "call": 1, "tool": "screenshot", "arguments": {}, "ok": true}
+{"time": 1796028467.1637719, "call": 2, "tool": "move", "arguments": {"x": 10, "y": 10}, "ok": true}

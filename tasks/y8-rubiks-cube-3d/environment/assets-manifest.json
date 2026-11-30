@@ -1,0 +1,112 @@
+{
+  "source_page": "https://www.y8.com/games/rubik_s_cube_3d",
+  "entry": "https://game317361.konggames.com/gamez/0031/7361/live/index.html?key=y8&value=default",
+  "engine": "Unity 2017.4.32f1 / IL2CPP asm.js",
+  "files": [
+    {
+      "path": "Build/RubiksWGL_build.asm.code.unityweb",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.code.unityweb",
+      "bytes": 4779972,
+      "sha256": "4f1ea3761b9371d7e4fddefd7be41f57ae452f7d623c761c5375e58b490610d1",
+      "offline_sha256": "628a30908055e1aad12a53090459149c7f38e7880bdd84dffcba7f9f27863ff1"
+    },
+    {
+      "path": "Build/RubiksWGL_build.asm.framework.unityweb",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.framework.unityweb",
+      "bytes": 91721,
+      "sha256": "e8b104b897fa78283ce04a916f5af48f3f61f782809961ff059f066fc8a2802b",
+      "offline_sha256": "67ad0a2a7bc40acc66365a68f58cb46c5cea768d85c2376bf698d29416a2ff7e"
+    },
+    {
+      "path": "Build/RubiksWGL_build.asm.memory.unityweb",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.memory.unityweb",
+      "bytes": 408772,
+      "sha256": "e91bc2d71b64ca83ed39ffb0b4788add7cca93422d75a0d6c94f3c18575ddc91",
+      "offline_sha256": "e91bc2d71b64ca83ed39ffb0b4788add7cca93422d75a0d6c94f3c18575ddc91"
+    },
+    {
+      "path": "Build/RubiksWGL_build.data.unityweb",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.data.unityweb",
+      "bytes": 1784124,
+      "sha256": "5e07baa453c78b96e73d327ac4c4b347a0e3a499dd6344bdff7c75551da25b4d",
+      "offline_sha256": "5e07baa453c78b96e73d327ac4c4b347a0e3a499dd6344bdff7c75551da25b4d"
+    },
+    {
+      "path": "Build/RubiksWGL_build.json",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.json",
+      "bytes": 462,
+      "sha256": "faf3f2721adf90c91a4b1bb460ef26e9ff9f58db3a6039aee57e25c80992ad9a",
+      "offline_sha256": "faf3f2721adf90c91a4b1bb460ef26e9ff9f58db3a6039aee57e25c80992ad9a"
+    },
+    {
+      "path": "Build/UnityLoader.js",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/Build/UnityLoader.js",
+      "bytes": 156042,
+      "sha256": "6c3146f716f968892bf1fd0bd76ead72a091ce91638a12d846393f08479e612d",
+      "offline_sha256": "6c3146f716f968892bf1fd0bd76ead72a091ce91638a12d846393f08479e612d"
+    },
+    {
+      "path": "TemplateData/UnityProgress.js",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/UnityProgress.js",
+      "bytes": 1186,
+      "sha256": "d0f54aef33f34fd123d1ebc048cf152e01294cb71809ce276e3e1304ba4e2830",
+      "offline_sha256": "d0f54aef33f34fd123d1ebc048cf152e01294cb71809ce276e3e1304ba4e2830"
+    },
+    {
+      "path": "TemplateData/favicon.ico",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/favicon.ico",
+      "bytes": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee",
+      "offline_sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "TemplateData/fullscreen.png",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/fullscreen.png",
+      "bytes": 345,
+      "sha256": "922b2a609219c96962e2e7af9d27c1f1935881de617c9d5cb08fdb0d034cafdc",
+      "offline_sha256": "922b2a609219c96962e2e7af9d27c1f1935881de617c9d5cb08fdb0d034cafdc"
+    },
+    {
+      "path": "TemplateData/progressEmpty.Light.png",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressEmpty.Light.png",
+      "bytes": 159,
+      "sha256": "efbfdb9313bdc0489d96339cf4352c1a80bc953050cf9a6c06a7ced0c0f1a4e2",
+      "offline_sha256": "efbfdb9313bdc0489d96339cf4352c1a80bc953050cf9a6c06a7ced0c0f1a4e2"
+    },
+    {
+      "path": "TemplateData/progressFull.Light.png",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressFull.Light.png",
+      "bytes": 142,
+      "sha256": "706765aced698c9790bb31eafd12b8161fadc46a62214926788a7a84cdc5fb51",
+      "offline_sha256": "706765aced698c9790bb31eafd12b8161fadc46a62214926788a7a84cdc5fb51"
+    },
+    {
+      "path": "TemplateData/progressLogo.Light.png",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressLogo.Light.png",
+      "bytes": 2259,
+      "sha256": "270d4f3c53ec8acbef1657520116e9bbd5efe074e4fc12db05fdb9a745ae96bb",
+      "offline_sha256": "270d4f3c53ec8acbef1657520116e9bbd5efe074e4fc12db05fdb9a745ae96bb"
+    },
+    {
+      "path": "TemplateData/style.css",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/style.css",
+      "bytes": 1686,
+      "sha256": "bc587443f441dea1c211c65cc369c54d748e1c3cbc0c56c97a029f927fe9e06c",
+      "offline_sha256": "bc587443f441dea1c211c65cc369c54d748e1c3cbc0c56c97a029f927fe9e06c"
+    },
+    {
+      "path": "TemplateData/webgl-logo.png",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/webgl-logo.png",
+      "bytes": 3587,
+      "sha256": "f02bcd2abdd299a100ab8e2a339b3f414727816901ecda211d68cb7ba0705da0",
+      "offline_sha256": "f02bcd2abdd299a100ab8e2a339b3f414727816901ecda211d68cb7ba0705da0"
+    },
+    {
+      "path": "index.html",
+      "url": "https://game317361.konggames.com/gamez/0031/7361/live/index.html",
+      "bytes": 965,
+      "sha256": "7561ca1e2711e9997b5efd021539cd89acea968a07101d248668f874a22498a8",
+      "offline_sha256": "111d50c95220f6e7135efa7c2b501f20023d5992facf4794723811607ab443d8"
+    }
+  ]
+}

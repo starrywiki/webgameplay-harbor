@@ -1,0 +1,1 @@
+{"baseline": 0.0, "oracle": 1.0, "gui_manual_turns": 1, "corruption_cases_rejected": ["crash", "missing-final", "missing-stickers", "nan-coordinate", "native-disagreement"], "menu_and_restart_gates": true, "oracle_submission_rejected": true, "deterministic_scramble": true}

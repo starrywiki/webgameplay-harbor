@@ -1,0 +1,22 @@
+schema_version = "1.4"
+[task]
+name = "webgame/y8-rubiks-cube-3d"
+description = "Restore the native offline Unity Rubik's Cube via generic GUI MCP."
+[metadata]
+category = "gui-game"
+difficulty = "hard"
+tags = ["webgame", "unity", "mcp", "rubiks-cube"]
+[agent]
+timeout_sec = 600.0
+user = "agent"
+[verifier]
+timeout_sec = 120.0
+user = "root"
+[environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+[[environment.mcp_servers]]
+name = "game"
+transport = "streamable-http"
+url = "http://game:8000/mcp"
