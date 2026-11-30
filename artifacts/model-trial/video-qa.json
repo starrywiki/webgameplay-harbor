@@ -1,0 +1,8 @@
+{
+  "duration": 451.48,
+  "width": 1024,
+  "height": 768,
+  "decoded_frames": 11287,
+  "last_frame_time": 451.44,
+  "decoder": "PyAV 16.0.1, full sequential decode"
+}

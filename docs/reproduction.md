@@ -77,3 +77,18 @@ The HTTP server uses the **application** lifespan for the persistent browser,
 not an MCP per-request/session lifespan. A reconnect must preserve the browser
 and cumulative call budget. One initial snapshot and a cumulative call count
 are explicitly checked after the transport reconnect test.
+
+## Optional host development tests
+
+The required acceptance commands above use Docker and do not require a host
+browser. To run the additional host tests, install the matching Playwright
+Chromium first (or explicitly set CHROMIUM_EXECUTABLE to your own browser):
+
+```bash
+.venv-runtime/bin/python -m playwright install chromium
+.venv-runtime/bin/python dev-tests/integration.py baseline
+.venv-runtime/bin/python dev-tests/integration.py positive
+.venv-runtime/bin/python dev-tests/integration.py interaction
+.venv-runtime/bin/python dev-tests/integration.py budget
+.venv-runtime/bin/python dev-tests/check_evidence.py
+```

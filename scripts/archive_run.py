@@ -45,6 +45,7 @@ if agent.exists():
         if p.is_file() and (
             p.name in ["codex.txt", "trajectory.json", "trajectory.jsonl"]
             or p.name.startswith("rollout-")
+            or (p.suffix == ".png" and "images" in p.relative_to(agent).parts)
         ):
             dest = out / "agent" / p.relative_to(agent)
             dest.parent.mkdir(parents=True, exist_ok=True)

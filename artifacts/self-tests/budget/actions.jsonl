@@ -1,2 +1,8 @@
 {"time": 1796028467.097868, "call": 1, "tool": "screenshot", "arguments": {}, "ok": true}
 {"time": 1796028467.1637719, "call": 2, "tool": "move", "arguments": {"x": 10, "y": 10}, "ok": true}
+{"time": 1796029636.124887, "call": 1, "tool": "click", "arguments": {"x": 815, "y": 670, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029643.5345511, "call": 2, "tool": "drag", "arguments": {"points": [[450, 300], [600, 300]], "duration_ms": 1000, "button": "left"}, "ok": true}
+{"time": 1796029646.066945, "call": 3, "tool": "drag", "arguments": {"points": [[450, 450], [450, 280]], "duration_ms": 1000, "button": "left"}, "ok": true}
+{"time": 1796029648.5373492, "call": 4, "tool": "drag", "arguments": {"points": [[600, 400], [450, 400]], "duration_ms": 1000, "button": "left"}, "ok": true}
+{"time": 1796029650.904505, "call": 5, "tool": "screenshot", "arguments": {}, "ok": true}
+{"time": 1796029650.995237, "call": 6, "tool": "move", "arguments": {"x": 10, "y": 10}, "ok": true}

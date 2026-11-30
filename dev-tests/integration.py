@@ -14,11 +14,8 @@ os.environ["TRUSTED_DIR"] = str(out)
 os.environ["GAME_DIR"] = str(ROOT / "tasks/y8-rubiks-cube-3d/environment/game")
 os.environ["ORACLE_MODE"] = "1"
 if case == "budget":
-    os.environ["MAX_CALLS"] = "2"
-os.environ.setdefault(
-    "CHROMIUM_EXECUTABLE",
-    "/Users/starry/Library/Caches/ms-playwright/chromium-1187/chrome-mac/Chromium.app/Contents/MacOS/Chromium",
-)
+    os.environ["MAX_CALLS"] = "6"
+
 sys.path.insert(0, str(ROOT / "tasks/y8-rubiks-cube-3d/environment/runtime"))
 sys.path.insert(0, str(ROOT / "tasks/y8-rubiks-cube-3d/tests"))
 import server
@@ -43,14 +40,31 @@ async def main():
         if not reply["ok"]:
             raise AssertionError(reply)
     elif case == "budget":
+        await server.click(815, 670)
+        for _ in range(100):
+            state = await r.page.evaluate("gameInstance.Module.__harborSnapshot()")
+            if (
+                state.get("state") == 1
+                and state.get("controller")
+                and not state.get("busy")
+            ):
+                break
+            await asyncio.sleep(0.3)
+        await server.drag([[450, 300], [600, 300]], 1000)
+        await server.drag([[450, 450], [450, 280]], 1000)
+        await server.drag([[600, 400], [450, 400]], 1000)
         await server.screenshot()
         await server.move(10, 10)
+        before = await r.page.evaluate("gameInstance.Module.__harborSnapshot()")
+        assert any(t["kind"] == "turn" and t["manual"] for t in before["events"])
         try:
             await server.screenshot()
         except ValueError:
             pass
         else:
             raise AssertionError("budget was not enforced")
+        after = await r.page.evaluate("gameInstance.Module.__harborSnapshot()")
+        assert before["events"] == after["events"] and before["epoch"] == after["epoch"]
     elif case == "interaction":
         await server.click(815, 670)
         for _ in range(100):
@@ -83,7 +97,7 @@ async def main():
             pass
         else:
             raise AssertionError("oracle evidence accepted as model run")
-    if case == "interaction":
+    if case in ["interaction", "budget"]:
         assert result["manual_turns"] > 0, result
     (out / "result.json").write_text(json.dumps(result, indent=2) + "\n")
     (out / "reward.txt").write_text(str(result["reward"]) + "\n")

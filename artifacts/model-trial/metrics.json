@@ -1,0 +1,36 @@
+{
+  "trial_id": "02c021c1b2724f119152f22c77e5fffe",
+  "reward": 1.0,
+  "runtime_seconds": 451.21,
+  "valid_gui_calls": 110,
+  "tool_histogram": {
+    "screenshot": 1,
+    "click": 81,
+    "wait": 5,
+    "drag": 22,
+    "key_press": 1
+  },
+  "actual_manual_turns": 39,
+  "first_manual_turn_call": 25,
+  "first_manual_turn_seconds": 235.6,
+  "native_final_state": 2,
+  "native_solved": true,
+  "runtime_errors": [],
+  "runtime_warnings": [
+    "Unable to decode audio data",
+    "Unable to decode audio data",
+    "Unable to decode audio data",
+    "Unable to decode audio data",
+    "Unable to decode audio data"
+  ],
+  "blocked_external_requests": [
+    "https://config.uca.cloud.unity3d.com/",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "http://testrubikbuild.ucoz.ru/fireloud.wav",
+    "http://testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg",
+    "http://testrubikbuild.ucoz.ru/fireloud.wav",
+    "http://testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events"
+  ]
+}

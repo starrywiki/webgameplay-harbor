@@ -75,3 +75,19 @@ no external advertisement SDK is required by this particular entrypoint.
 External navigation/requests/popups are blocked. The old Unity audio decoder
 can produce exactly `Unable to decode audio data`; that is recorded as a warning.
 Other page errors and browser crashes invalidate evidence.
+
+
+## Deliberately blocked non-core requests
+
+The native player also attempts Unity cloud configuration/analytics requests
+(`config.uca.cloud.unity3d.com`, `cdp.cloud.unity3d.com`) and optional legacy
+sound downloads (`testrubikbuild.ucoz.ru/fireloud.wav` and
+`testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg`). The offline route policy rejects
+these requests; they are not required by rendering, controls, scrambling or
+completion. Their URLs are retained in each trial's blocked_requests evidence.
+
+The benchmark is visual GUI only; audio fidelity is deliberately omitted.
+Legacy failed sound decoding is captured as a known warning. These are not
+silently described as locally cached assets. The canonical successful trial
+has zero fatal runtime errors and reaches completion with these requests
+blocked. No public network access was enabled to make the trial succeed.

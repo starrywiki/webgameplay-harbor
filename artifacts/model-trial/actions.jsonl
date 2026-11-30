@@ -1,0 +1,110 @@
+{"time": 1796029237.4486973, "call": 1, "tool": "screenshot", "arguments": {}, "ok": true}
+{"time": 1796029242.9409525, "call": 2, "tool": "click", "arguments": {"x": 811.0, "y": 677.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029246.0474565, "call": 3, "tool": "wait", "arguments": {"duration_ms": 5000}, "ok": true}
+{"time": 1796029257.4210868, "call": 4, "tool": "drag", "arguments": {"points": [[600.0, 400.0], [700.0, 440.0]], "duration_ms": 500, "button": "right"}, "ok": true}
+{"time": 1796029261.7088745, "call": 5, "tool": "drag", "arguments": {"points": [[750.0, 500.0], [880.0, 500.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029266.8483922, "call": 6, "tool": "drag", "arguments": {"points": [[800.0, 500.0], [1000.0, 500.0]], "duration_ms": 1000, "button": "left"}, "ok": true}
+{"time": 1796029273.992177, "call": 7, "tool": "click", "arguments": {"x": 39.0, "y": 37.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029279.8140616, "call": 8, "tool": "click", "arguments": {"x": 816.0, "y": 429.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029282.9263015, "call": 9, "tool": "click", "arguments": {"x": 816.0, "y": 681.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029286.0243187, "call": 10, "tool": "wait", "arguments": {"duration_ms": 100}, "ok": true}
+{"time": 1796029288.5459986, "call": 11, "tool": "wait", "arguments": {"duration_ms": 4000}, "ok": true}
+{"time": 1796029297.6701236, "call": 12, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [900.0, 600.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029304.9323633, "call": 13, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [900.0, 600.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029310.848752, "call": 14, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [900.0, 600.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029317.1378274, "call": 15, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [900.0, 600.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029323.9852629, "call": 16, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [500.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029330.1130252, "call": 17, "tool": "drag", "arguments": {"points": [[200.0, 680.0], [200.0, 0.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029339.0887556, "call": 18, "tool": "drag", "arguments": {"points": [[200.0, 500.0], [200.0, 280.0]], "duration_ms": 400, "button": "left"}, "ok": true}
+{"time": 1796029345.534244, "call": 19, "tool": "drag", "arguments": {"points": [[200.0, 0.0], [200.0, 760.0]], "duration_ms": 600, "button": "left"}, "ok": true}
+{"time": 1796029423.9212716, "call": 20, "tool": "drag", "arguments": {"points": [[200.0, 600.0], [200.0, 300.0]], "duration_ms": 400, "button": "left"}, "ok": true}
+{"time": 1796029430.805212, "call": 21, "tool": "drag", "arguments": {"points": [[516.0, 482.0], [386.0, 482.0]], "duration_ms": 400, "button": "left"}, "ok": true}
+{"time": 1796029436.813846, "call": 22, "tool": "wait", "arguments": {"duration_ms": 500}, "ok": true}
+{"time": 1796029441.1960876, "call": 23, "tool": "drag", "arguments": {"points": [[480.0, 482.0], [360.0, 482.0]], "duration_ms": 500, "button": "right"}, "ok": true}
+{"time": 1796029447.08532, "call": 24, "tool": "key_press", "arguments": {"keys": "ArrowLeft"}, "ok": true}
+{"time": 1796029452.7600899, "call": 25, "tool": "click", "arguments": {"x": 458.0, "y": 482.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029457.9838338, "call": 26, "tool": "drag", "arguments": {"points": [[100.0, 600.0], [230.0, 600.0]], "duration_ms": 300, "button": "left"}, "ok": true}
+{"time": 1796029471.0720267, "call": 27, "tool": "click", "arguments": {"x": 608.0, "y": 383.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029475.5982485, "call": 28, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029481.536066, "call": 29, "tool": "click", "arguments": {"x": 608.0, "y": 383.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029482.2661474, "call": 30, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029483.0363069, "call": 31, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029483.7752743, "call": 32, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029489.334938, "call": 33, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029490.0762413, "call": 34, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029490.8355668, "call": 35, "tool": "drag", "arguments": {"points": [[50.0, 600.0], [950.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029518.1974766, "call": 36, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029518.9586687, "call": 37, "tool": "click", "arguments": {"x": 609.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029519.7197223, "call": 38, "tool": "drag", "arguments": {"points": [[950.0, 600.0], [50.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029522.1791627, "call": 39, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029522.9431765, "call": 40, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029534.3140109, "call": 41, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029535.0427272, "call": 42, "tool": "click", "arguments": {"x": 414.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029535.7770402, "call": 43, "tool": "click", "arguments": {"x": 511.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029536.5296252, "call": 44, "tool": "click", "arguments": {"x": 536.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029537.271565, "call": 45, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029538.0267906, "call": 46, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029538.781203, "call": 47, "tool": "drag", "arguments": {"points": [[50.0, 600.0], [950.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029548.0793903, "call": 48, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029548.8141534, "call": 49, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029549.5443275, "call": 50, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029550.2996254, "call": 51, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029551.0241942, "call": 52, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029551.7536232, "call": 53, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029552.487992, "call": 54, "tool": "drag", "arguments": {"points": [[950.0, 600.0], [50.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029561.7470086, "call": 55, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029562.5779467, "call": 56, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029563.3639913, "call": 57, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029564.1378524, "call": 58, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029564.896455, "call": 59, "tool": "drag", "arguments": {"points": [[50.0, 600.0], [950.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029574.7482748, "call": 60, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029575.622014, "call": 61, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029576.3822558, "call": 62, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029577.1532812, "call": 63, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029577.899369, "call": 64, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029578.6638315, "call": 65, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029579.4525163, "call": 66, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029580.2133405, "call": 67, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029585.4131627, "call": 68, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029586.1681137, "call": 69, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029586.959196, "call": 70, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029587.7729676, "call": 71, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029588.5441709, "call": 72, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029589.2944295, "call": 73, "tool": "click", "arguments": {"x": 536.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029590.07979, "call": 74, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029590.8841274, "call": 75, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029591.6654284, "call": 76, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029592.5047917, "call": 77, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029593.4463744, "call": 78, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029594.204823, "call": 79, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029601.418643, "call": 80, "tool": "drag", "arguments": {"points": [[950.0, 600.0], [50.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029603.915643, "call": 81, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029604.6584957, "call": 82, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029605.3968484, "call": 83, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029606.1246963, "call": 84, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029606.8859859, "call": 85, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029607.6402895, "call": 86, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029608.3837123, "call": 87, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029609.152361, "call": 88, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029609.897077, "call": 89, "tool": "drag", "arguments": {"points": [[50.0, 600.0], [950.0, 600.0]], "duration_ms": 500, "button": "left"}, "ok": true}
+{"time": 1796029626.1316745, "call": 90, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029626.8843627, "call": 91, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029627.610971, "call": 92, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029628.4140408, "call": 93, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029629.3043835, "call": 94, "tool": "click", "arguments": {"x": 511.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029630.1852367, "call": 95, "tool": "click", "arguments": {"x": 488.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029631.0077379, "call": 96, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029631.8855388, "call": 97, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029632.8569643, "call": 98, "tool": "click", "arguments": {"x": 609.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029633.7599077, "call": 99, "tool": "click", "arguments": {"x": 609.0, "y": 361.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029644.5750713, "call": 100, "tool": "click", "arguments": {"x": 511.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029645.455332, "call": 101, "tool": "click", "arguments": {"x": 536.0, "y": 483.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029646.302216, "call": 102, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029647.1728365, "call": 103, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029648.0201504, "call": 104, "tool": "click", "arguments": {"x": 414.0, "y": 385.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029648.897495, "call": 105, "tool": "click", "arguments": {"x": 414.0, "y": 409.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029649.7508917, "call": 106, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029650.598573, "call": 107, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029651.4933352, "call": 108, "tool": "click", "arguments": {"x": 511.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029652.329932, "call": 109, "tool": "click", "arguments": {"x": 488.0, "y": 286.0, "button": "left", "duration_ms": 80}, "ok": true}
+{"time": 1796029653.1316445, "call": 110, "tool": "wait", "arguments": {"duration_ms": 1200}, "ok": true}

@@ -12,7 +12,7 @@ flowchart LR
   B --> E[私有证据卷: 原生状态 / 动作 / 视频]
   H -->|结束后以 root 运行| V[tests/test.sh]
   E -->|私有 Unix socket: finalize| V
-  V --> R[/logs/verifier/reward.txt]
+  V --> R["/logs/verifier/reward.txt"]
 ```
 
 Agent 容器与游戏容器分开。游戏只加入 Docker `internal: true` 网络，无公网默认路由；Agent 所在网络保留模型服务访问。游戏静态服务仅监听游戏容器的 127.0.0.1:8765。MCP 端口只返回 GUI 图片和操作结果，没有文件读取、DOM、evaluate、状态导出、调试协议或任意 URL 接口。
@@ -40,7 +40,7 @@ CODEX_FORCE_AUTH_JSON=1 .venv/bin/harbor run \
   --jobs-dir jobs --job-name model-trial
 ```
 
-凭据由 Harbor 从操作者已有的 Codex 登录中解析，不存入仓库、镜像或游戏容器。也可按 Harbor 认证配置使用自己的 API Key。模型 ID 是否可用取决于操作者账号。任务配置固定 Harbor 0.27.0 / schema 1.4，Codex CLI 0.164.0；GUI 运行时使用 MCP SDK 1.26.0、Playwright/Chromium 1.58.0，传递依赖见 runtime/requirements.lock。
+凭据由 Harbor 从操作者已有的 Codex 登录中解析，不存入仓库、镜像或游戏容器。也可按 Harbor 认证配置使用自己的 API Key。模型 ID 是否可用取决于操作者账号。任务配置固定 Harbor 0.27.0 / schema 1.4，Codex CLI 0.164.0；GUI 运行时使用 MCP SDK 1.26.0、Playwright 1.58.0 / Chromium 145.0.7632.0，传递依赖见 runtime/requirements.lock。
 
 每个 Trial 创建新的游戏容器、浏览器 Context 和私有卷。没有浏览器缓存、localStorage、IndexedDB、Unity PlayerPrefs 跨 Trial 共享。没有 `container_name` 固定命名，不同 Compose project 的 Trial 互相隔离。
 
@@ -86,7 +86,7 @@ CODEX_FORCE_AUTH_JSON=1 .venv/bin/harbor run \
 
 ## 模型试玩结果
 
-实测结果和可播放视频将在完整 Harbor Trial 结束后汇总至 `artifacts/model-trial/` 与 `docs/evaluation.md`。只将同一次运行的轨迹、视频、状态证据和分数放在一起；Oracle 与模型试玩分开。
+正式实测：**Codex 0.164.0 + gpt-6.1-sol 得分 1.0，Harbor 零异常**。本局共 110 次 GUI 调用、39 次实际转层，运行时总墙钟 451.21 秒。完整录像、轨迹和判分证据见 [模型运行归档](artifacts/model-trial/)，分析见 [实测报告](docs/evaluation.md)。同次运行的证据保持在一起，Oracle 与模型试玩分开。
 
 ## 批量造题扩展方案
 

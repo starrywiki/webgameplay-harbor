@@ -1,0 +1,1 @@
+{"reward": 1.0, "reason": "solved after valid scramble", "manual_turns": 39, "eligible_epochs": [1, 2], "final_epoch": 2, "native_solved": true, "oracle_used": false}
